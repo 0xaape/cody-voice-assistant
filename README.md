@@ -1,10 +1,11 @@
-# cody-voice-assistant
-Offline voice assistant in C++ using WinAPI and Vosk speech recognition
+
+
 # Cody — Offline Voice Assistant (C++ / WinAPI / Vosk)
 
 ![C++](https://shields.io)
 ![Platform](https://shields.io)
 ![Vosk](https://shields.io)
+
 
 Лёгкий и быстрый консольный голосовой ассистент на чистом **C++** и нативном **Windows API** с локальным распознаванием речи. Работает полностью автономно без облачных серверов и задержек.
 
