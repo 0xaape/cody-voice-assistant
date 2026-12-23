@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cody_orig/cody_orig.vcxproj" Id="a353e3fc-8a70-4c58-b6cb-12f099dc6aa2" />
+</Solution>
